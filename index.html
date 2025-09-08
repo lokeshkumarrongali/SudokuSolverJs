@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Nexus - Brain Game Revolution</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="floating-particles"></div>
+    
+    <div class="container">
+        <div class="header">
+            <div class="logo">SUDOKU NEXUS</div>
+            <div class="tagline">BRAIN GAME REVOLUTION</div>
+        </div>
+        
+        <div class="game-container">
+            <div class="stats-bar">
+                <div class="stat">
+                    <div class="stat-value" id="timeValue">00:00</div>
+                    <div class="stat-label">Time</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value" id="movesValue">0</div>
+                    <div class="stat-label">Moves</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-value" id="hintValue">3</div>
+                    <div class="stat-label">Hints</div>
+                </div>
+            </div>
+            
+            <div class="mode-switcher">
+                <button class="mode-btn active" id="solverMode">Solver Mode</button>
+                <button class="mode-btn" id="puzzleMode">Puzzle Mode</button>
+            </div>
+            
+            <div id="grid" class="grid"></div>
+            
+            <div class="controls">
+                <button class="btn btn-primary" id="newPuzzleBtn">
+                    <span>🎯 New Puzzle</span>
+                </button>
+                <button class="btn btn-secondary" id="solveBtn">
+                    <span>🚀 Solve It</span>
+                </button>
+                <button class="btn btn-accent" id="resetBtn">
+                    <span>🔄 Reset</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
